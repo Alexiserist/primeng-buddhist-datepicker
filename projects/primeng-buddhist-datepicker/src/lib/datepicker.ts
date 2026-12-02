@@ -46,7 +46,7 @@ import {
     DatePickerMonthChangeEvent,
     DatePickerPassThrough,
     DatePickerResponsiveOptions,
-    DatePickerTypeView,
+    DatePickerViewType,
     DatePickerYearChangeEvent,
     LocaleSettings,
     Month,
@@ -911,10 +911,10 @@ export class DatePicker extends BaseInput<DatePickerPassThrough> {
      * Type of view to display, valid values are "date" for datepicker and "month" for month picker.
      * @group Props
      */
-    @Input() get view(): DatePickerTypeView {
+    @Input() get view(): DatePickerViewType {
         return this._view;
     }
-    set view(view: DatePickerTypeView) {
+    set view(view: DatePickerViewType) {
         this._view = view;
         this.currentView = this._view;
     }
@@ -1286,7 +1286,7 @@ export class DatePicker extends BaseInput<DatePickerPassThrough> {
 
     _firstDayOfWeek!: number;
 
-    _view: DatePickerTypeView = 'date';
+    _view: DatePickerViewType = 'date';
 
     preventFocus: Nullable<boolean>;
 
@@ -1833,7 +1833,7 @@ export class DatePicker extends BaseInput<DatePickerPassThrough> {
         }
     }
 
-    setCurrentView(currentView: DatePickerTypeView) {
+    setCurrentView(currentView: DatePickerViewType) {
         this.currentView = currentView;
         this.cd.detectChanges();
         this.alignOverlay();

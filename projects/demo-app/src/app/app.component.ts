@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { DatePickerModule } from 'primeng-buddhist-year-datepicker';
 
@@ -7,6 +7,7 @@ import { DatePickerModule } from 'primeng-buddhist-year-datepicker';
   selector: 'app-root',
   imports: [DatePickerModule, FormsModule, ReactiveFormsModule],
   templateUrl: './app.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './app.component.css'
 })
 export class AppComponent {

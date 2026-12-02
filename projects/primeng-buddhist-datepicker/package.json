@@ -1,7 +1,7 @@
 {
   "name": "primeng-buddhist-year-datepicker",
-  "version": "21.0.2",
-  "description": "A PrimeNG v21 compatible Angular datepicker with Buddhist year (BE) calendar support for Thai localization and Buddhist users.",
+  "version": "22.0.0",
+  "description": "A PrimeNG v22 compatible Angular datepicker with Buddhist year (BE) calendar support for Thai localization and Buddhist users.",
   "author": "alexiserist",
   "license": "MIT",
   "keywords": [
@@ -29,13 +29,17 @@
     "url": "https://github.com/Alexiserist/primeng-buddhist-datepicker/issues"
   },
   "peerDependencies": {
-    "@angular/common": "^21.0.0",
-    "@angular/compiler": "^21.0.0",
-    "@angular/core": "^21.0.0",
-    "@angular/forms": "^21.0.0",
-    "primeng": "^21.0.0",
-    "@primeuix/themes": "^2.0.0",
-    "primeicons": "^7.0.0"
+    "@angular/common": "^22.1.0",
+    "@angular/compiler": "^22.1.0",
+    "@angular/core": "^22.1.0",
+    "@angular/forms": "^22.1.0",
+    "@primeuix/motion": "^1.0.0",
+    "@primeuix/styles": "^3.1.1",
+    "@primeuix/themes": "^3.1.1",
+    "@primeuix/utils": "^0.8.3",
+    "primeicons": "^7.0.0",
+    "primeng": "^22.1.6",
+    "rxjs": "^7.8.1"
   },
   "dependencies": {
     "tslib": "^2.3.0"
